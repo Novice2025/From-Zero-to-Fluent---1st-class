@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your English Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none; /* IE and Edge */
+            scrollbar-width: none; /* Firefox */
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-white antialiased">
+
+    <!-- Header -->
+    <header class="px-8 py-6 flex items-center justify-between sticky top-0 z-50 bg-gray-950/90 backdrop-blur-sm">
+        <div class="flex items-center space-x-2">
+            <span class="text-3xl font-extrabold tracking-widest text-red-600">BE</span>
+            <span class="text-2xl font-bold tracking-tight">Your English Hub</span>
+        </div>
+        
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="py-12 px-8">
+
+        <!-- Hero Section - Revised for better visual organization -->
+        <div class="relative w-full h-96 lg:h-[450px] bg-cover bg-center rounded-xl overflow-hidden shadow-2xl" style="background-image: linear-gradient(to top, rgba(17, 24, 39, 1), transparent), url('https://placehold.co/1200x600/1f2937/d1d5db?text=Welcome+to+Your+English+Hub')">
+            <div class="absolute inset-0 p-8 flex flex-col justify-center">
+                <div class="max-w-2xl bg-gray-800/80 p-8 rounded-xl shadow-xl backdrop-blur-sm">
+                    <h1 class="text-3xl md:text-5xl font-bold text-white mb-4 tracking-tight drop-shadow-lg">Welcome to Your English Hub!</h1>
+                    <div class="space-y-4">
+                        <p class="text-gray-300 text-lg">
+                            My goal is to help you master business English using a simple, effective "<span class="text-cyan-400 font-bold">Lego-block</span>" method.
+                        </p>
+                        <p class="text-gray-300 text-lg">
+                            We'll break down sentences into small, manageable pieces so you can build confidence and speak naturally in professional settings.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- English Block Bank: Essential Phrases -->
+        <section class="mt-16">
+            <h2 class="text-2xl font-semibold mb-4 text-red-600">English Block Bank: Essential Phrases</h2>
+            
+            <!-- Section 1: Identity: "Who I Am" -->
+            <h3 class="text-xl font-bold mt-8 mb-4">1. Identity: "Who I Am"</h3>
+            <div class="grid grid-cols-1 gap-6">
+
+                <!-- Block 1.1: I & I am -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">1.1 I & I am</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">I</span> = Eu<br/>
+                        <span class="font-bold text-cyan-400">I am</span> = Eu sou / Eu estou
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Observation:</strong> In English, we don't have separate verbs for "ser" and "estar." Both meanings are covered by the verb "**to be**." The context of the sentence clarifies whether you mean "I am a person" (permanent state) or "I am happy" (temporary state).
+                        <br/>
+                        (Em inglês, não há verbos separados para "ser" e "estar".)
+                    </p>
+                </div>
+
+                <!-- Block 1.2: How to ask and answer about your profession -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">1.2 How to ask and answer about your profession</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">How to ask:</span><br/>
+                        1. <span class="text-gray-200">What do you do?</span><br/>
+                        (O mais educado e comum em ambientes profissionais.)
+                        <br/>
+                        Outras opções:<br/>
+                        2. What is your job?<br/>
+                        3. What is your position?<br/>
+                        <br/>
+                        <span class="font-bold text-cyan-400">How to answer:</span><br/>
+                        <span class="text-gray-200">I am a manager.</span>
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Observation:</strong> Before a singular profession, use the indefinite article "a" or "an." For example, "a manager" or "an engineer."
+                    </p>
+                </div>
+
+                <!-- Block 1.3: "a" vs. "an" -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">1.3 Grammar Tip: "a" vs. "an"</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        Use <span class="font-bold text-cyan-400">"a"</span> before words that start with a consonant sound (ex: a manager, a doctor).
+                        <br/>
+                        Use <span class="font-bold text-cyan-400">"an"</span> before words that start with a vowel sound (ex: an engineer, an accountant).
+                        <br/><br/>
+                        The sound is the most important part!
+                    </p>
+                    <div class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Exercício:</strong> "Eu sou diretor de vendas."
+                        <br/>
+                        <textarea id="practice-1" class="mt-2 w-full p-2 bg-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-red-600" placeholder="Sua resposta..."></textarea>
+                        <div class="mt-2 flex items-center justify-between">
+                            <button onclick="checkAnswer('practice-1', 'I am a sales director.')" class="bg-red-600 hover:bg-red-700 text-white font-bold py-1 px-4 rounded-lg text-sm transition-colors duration-300">
+                                Verificar Resposta
+                            </button>
+                            <span id="feedback-1" class="text-sm font-semibold"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Block 1.4: Where I Work (at) -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">1.4 Where I Work: "at"</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">I work at</span> [company] = Eu trabalho em/na [empresa]
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>(Por que "at"?)</strong> Para um ponto ou local específico, como a empresa em que trabalha.
+                    </p>
+                    <div class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm mt-4">
+                        <strong>Exercício:</strong> "Eu trabalho na Microsoft."
+                        <br/>
+                        <textarea id="practice-2" class="mt-2 w-full p-2 bg-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-red-600" placeholder="Sua resposta..."></textarea>
+                        <div class="mt-2 flex items-center justify-between">
+                            <button onclick="checkAnswer('practice-2', 'I work at Microsoft.')" class="bg-red-600 hover:bg-red-700 text-white font-bold py-1 px-4 rounded-lg text-sm transition-colors duration-300">
+                                Verificar Resposta
+                            </button>
+                            <span id="feedback-2" class="text-sm font-semibold"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Block 1.5: Where I Work (in) -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">1.5 Where I Work: "in"</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">I work in</span> [area/department] = Eu trabalho em/na [área/departamento]
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>(Por que "in"?)</strong> Para áreas e departamentos específicos.
+                        <br/>
+                        <strong>Exemplos:</strong><br/>
+                        1. I work in Human Resources.<br/>
+                        2. He works in software development.<br/>
+                        3. She works in finance.<br/>
+                    </p>
+                    <div class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm mt-4">
+                        <strong>Exercício:</strong> "Ele trabalha em vendas."
+                        <br/>
+                        <textarea id="practice-3" class="mt-2 w-full p-2 bg-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-red-600" placeholder="Sua resposta..."></textarea>
+                        <div class="mt-2 flex items-center justify-between">
+                            <button onclick="checkAnswer('practice-3', 'He works in sales.')" class="bg-red-600 hover:bg-red-700 text-white font-bold py-1 px-4 rounded-lg text-sm transition-colors duration-300">
+                                Verificar Resposta
+                            </button>
+                            <span id="feedback-3" class="text-sm font-semibold"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Block 1.6: Working on a team -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">1.6 Working on a team</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">I work on a team</span> of 10 staff.
+                        <br/>
+                        (Eu trabalho em uma equipe de 10 funcionários.)
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>(Por que "on"?)</strong> A preposição "on" é usada para se referir a fazer parte de um grupo ou comitê, como uma equipe ou um projeto. Ela indica que você está participando ou trabalhando "sobre" um conjunto de pessoas ou uma iniciativa.
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed mt-4">
+                        <strong>Explanation:</strong> In a professional environment, it's more specific to use **"staff"** instead of "people" when referring to a group of colleagues or employees. While "people" isn't wrong, "staff" is a more formal and precise term in a business context.
+                    </p>
+                </div>
+
+                <!-- Block 1.7: Reporting to someone -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">1.7 Reporting to someone</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">I report to</span> Jane Doe.
+                        <br/>
+                        (Eu me reporto a Jane Doe.)
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> In English, "I report to..." is the standard and professional way to state who your direct supervisor is. It means you are accountable to this person and they manage your work.
+                    </p>
+                    <div class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm mt-4">
+                        <strong>Exercício:</strong> "Eu tenho um chefe no Brasil e reporto ao CFO na França."
+                        <br/>
+                        <textarea id="practice-4" class="mt-2 w-full p-2 bg-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-red-600" placeholder="Sua resposta..."></textarea>
+                        <div class="mt-2 flex items-center justify-between">
+                            <button onclick="checkAnswer('practice-4', 'I have a boss in Brazil and I report to the CFO in France.')" class="bg-red-600 hover:bg-red-700 text-white font-bold py-1 px-4 rounded-lg text-sm transition-colors duration-300">
+                                Verificar Resposta
+                            </button>
+                            <span id="feedback-4" class="text-sm font-semibold"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Block 1.8: Common Confusions -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">1.8 Common Confusions</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        Professions that cause confusion for Brazilians:
+                        <br/><br/>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li><span class="font-bold text-cyan-400">I am an engineer</span></li>
+                            <li><span class="font-bold text-cyan-400">I am an analyst</span></li>
+                            <li><span class="font-bold text-cyan-400">I am an accountant</span></li>
+                            <li><span class="font-bold text-cyan-400">I am a lawyer</span></li>
+                            <li><span class="font-bold text-cyan-400">I am a financial analyst</span></li>
+                            <li><span class="font-bold text-cyan-400">I am a sales representative</span></li>
+                            <li><span class="font-bold text-cyan-400">I work in customer service</span></li>
+                            <li><span class="font-bold text-cyan-400">I work in sales</span></li>
+                            <li><span class="font-bold text-cyan-400">I work in accounting</span></li>
+                            <li><span class="font-bold text-cyan-400">I work in finance</span></li>
+                        </ul>
+                    </p>
+                </div>
+            </div>
+
+            ---
+
+            <!-- Section 2: Work Location & Schedule -->
+            <h3 class="text-xl font-bold mt-8 mb-4">2. Work Location & Schedule</h3>
+            <div class="grid grid-cols-1 gap-6">
+
+                <!-- Block 2.1: Working from home -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">2.1 I work from home</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">I work from home today.</span>
+                        <br/>
+                        (Eu trabalho de casa hoje)
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> To say you work from home, the most natural English phrase is "I work from home." The expression "do home office" is not used by native English speakers in this context.
+                    </p>
+                </div>
+
+                <!-- Block 2.2: Working in a specific place -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">2.2 I work in [location]</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">I work in Moema.</span><br/>
+                        2. <span class="font-bold text-cyan-400">I work in São Paulo.</span><br/>
+                        3. <span class="font-bold text-cyan-400">I work in Brazil.</span><br/>
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> Use **"in"** to indicate that your work activity takes place within the boundaries of a larger geographical location.
+                    </p>
+                </div>
+
+                <!-- Block 2.3: Working with someone or something -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">2.3 I work with...</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">I work with Luccas.</span><br/>
+                        2. <span class="font-bold text-cyan-400">I work with plastic materials.</span><br/>
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> The preposition **"with"** is used to indicate that you work in collaboration with a person or that you use a material or object as part of your work.
+                    </p>
+                </div>
+
+                <!-- Block 2.4: Where you are now -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">2.4 Where you are now</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">I am at work.</span><br/>
+                        2. <span class="font-bold text-cyan-400">I am at home.</span><br/>
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> Use the construction **"I am at..."** to express your current state or where you are located. This is different from "I work at...", which indicates your place of employment.
+                    </p>
+                </div>
+                
+                <!-- Block 2.5: Out of the office -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">2.5 Out of the office</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">I am out of the office.</span><br/>
+                        2. <span class="font-bold text-cyan-400">I am away.</span><br/>
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> These phrases are used to indicate that you are not available to work due to vacation, illness, or other reasons.
+                    </p>
+                </div>
+                
+                <!-- Block 2.6: Headquarters and company size -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">2.6 Company Size & Location</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">Our headquarters are in São Paulo.</span><br/>
+                        2. <span class="font-bold text-cyan-400">I work in a small company.</span><br/>
+                        3. <span class="font-bold text-cyan-400">He works for a large company.</span><br/>
+                        4. <span class="font-bold text-cyan-400">I work in a plant.</span><br/>
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Tip:</strong> "headquarters" is often treated as a plural noun.
+                    </p>
+                </div>
+
+                <!-- Block 2.7: What I'm working on -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">2.7 What I'm working on</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">I am working on the report.</span><br/>
+                        2. <span class="font-bold text-cyan-400">I am working on the project.</span><br/>
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> The expression **"I am working on..."** is versatile and indicates that you are actively involved in a task, project, or document.
+                    </p>
+                </div>
+                
+                <!-- Block 2.8: I worked at it -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">2.8 I worked at it</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">The problem was hard, but I worked at it and fixed it.</span>
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> The phrase "I worked at it" indicates that you put effort and dedication into a task, especially a challenging one.
+                    </p>
+                </div>
+            </div>
+            
+            ---
+
+            <!-- Section 3: The Workday & Job Status -->
+            <h3 class="text-xl font-bold mt-8 mb-4">3. The Workday & Job Status</h3>
+            <div class="grid grid-cols-1 gap-6">
+
+                <!-- Block 3.1: I have a 9 to 5 job -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">3.1 I have a 9 to 5 job</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">I have a 9 to 5 job.</span><br/>
+                        (Eu tenho um emprego em horário comercial/CLT.)
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> "A 9 to 5 job" is an idiomatic expression in English that refers to a standard, full-time job with regular working hours. It's the equivalent of a "CLT" job in Brazil. The phrase "I've got" is a common and casual way to say "I have."
+                    </p>
+                </div>
+
+                <!-- Block 3.2: I've joined the company -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">3.2 I've joined the company</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">I've joined the company in June.</span><br/>
+                        (Eu entrei na empresa em junho.)
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> "To join a company" is a professional and common way to state that you started working there.
+                    </p>
+                </div>
+                
+                <!-- Block 3.3: Working Hours & Days -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">3.3 Working Hours & Days</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">My working hours are from 9 a.m. to 6 p.m.</span><br/>
+                        (Meu horário de trabalho é das 9h às 18h.)<br/><br/>
+                        2. <span class="font-bold text-cyan-400">Working days</span> = Dias úteis<br/>
+                        3. <span class="font-bold text-cyan-400">Business days</span> = Dias de expediente<br/>
+                        4. <span class="font-bold text-cyan-400">I work Monday to Friday.</span> = Eu trabalho de segunda a sexta.<br/>
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> These phrases are used to define your working schedule. "Working days" and "business days" are often used interchangeably to refer to weekdays.
+                    </p>
+                </div>
+
+                <!-- Block 3.4: I have been working... (Present Perfect Continuous) -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">3.4 I have been working... (Present Perfect Continuous)</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">I have been working in this position for 5 years.</span><br/>
+                        (Eu estou trabalhando nesta posição por 5 anos.)<br/><br/>
+                        This tense is used for an action that started in the past and is still continuing in the present.
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>5 Common Examples:</strong><br/>
+                        1. <span class="font-bold text-cyan-400">I have been managing this team since 2020.</span><br/>
+                        (Eu tenho gerenciado esta equipe desde 2020.)<br/>
+                        2. <span class="font-bold text-cyan-400">We have been developing this project for months.</span><br/>
+                        (Nós estamos desenvolvendo este projeto por meses.)<br/>
+                        3. <span class="font-bold text-cyan-400">The company has been growing rapidly.</span><br/>
+                        (A empresa tem crescido rapidamente.)<br/>
+                        4. <span class="font-bold text-cyan-400">I've been learning new skills in my role.</span><br/>
+                        (Eu tenho aprendido novas habilidades no meu papel.)<br/>
+                        5. <span class="font-bold text-cyan-400">They have been negotiating the contract all week.</span><br/>
+                        (Eles têm negociado o contrato a semana inteira.)
+                    </p>
+                </div>
+                
+                <!-- Block 3.5: I have a hybrid job -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">3.5 I have a hybrid job</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">I have a hybrid job.</span><br/>
+                        (Eu tenho um emprego híbrido.)
+                    </p>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        There are a few ways to describe your hybrid work schedule:<br/><br/>
+                        1. <span class="font-bold text-cyan-400">I work in-person two times a week.</span> (Eu trabalho presencialmente duas vezes por semana.)<br/>
+                        2. <span class="font-bold text-cyan-400">I go to the office two days a week.</span> (Eu vou ao escritório dois dias por semana.)<br/>
+                        3. <span class="font-bold text-cyan-400">I work from home most of the time.</span> (Eu trabalho de casa a maior parte do tempo.)<br/>
+                        4. <span class="font-bold text-cyan-400">My company has a flexible hybrid model.</span> (Minha empresa tem um modelo híbrido flexível.)
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> To talk about your hybrid work schedule, you can specify the number of days you are in the office per week or per month. It's more common to use "**per week**" or "**a week**" when talking about a hybrid schedule. The word "**in-person**" is a good substitute for "presencialmente." You can also describe the work model in a more general way.
+                    </p>
+                </div>
+            </div>
+
+            ---
+
+            <!-- Section 4: Residential Location: "Where I Live" -->
+            <h3 class="text-xl font-bold mt-8 mb-4">4. Residential Location: "Where I Live"</h3>
+            <div class="grid grid-cols-1 gap-6">
+
+                <!-- Block 4.1: I live in {Zona Sul} -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">4.1 City Zones</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">I live in the South Zone of São Paulo.</span><br/>
+                        (Eu moro na Zona Sul de São Paulo.)<br/><br/>
+                        Alternatively, you can use **"side"**:
+                        1. <span class="font-bold text-cyan-400">I live on the north side of the city.</span><br/>
+                        2. <span class="font-bold text-cyan-400">I live on the east side of the city.</span><br/>
+                        3. <span class="font-bold text-cyan-400">I live on the west side of the city.</span><br/>
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> While "Zona" translates to "Zone," using "**side**" is a very common and natural way to talk about the different areas of a city in English, especially for the cardinal directions.
+                    </p>
+                </div>
+                
+                <!-- Block 4.2: Other common ways to say where you live -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">4.2 Other ways to say "where I live"</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        There are several phrases to express where you live, each with a slightly different nuance.<br/><br/>
+                        1. <span class="font-bold text-cyan-400">I'm from...</span> (Indicates where you were born or grew up)<br/>
+                        2. <span class="font-bold text-cyan-400">I'm based in...</span> (Commonly used in a professional context to indicate your main location of work/residence)<br/>
+                        3. <span class="font-bold text-cyan-400">I reside in...</span> (More formal, often used in official documents or formal introductions)<br/>
+                        4. <span class="font-bold text-cyan-400">My home is in...</span> (More personal, but also common)<br/>
+                    </p>
+                </div>
+            </div>
+
+            ---
+
+            <h3 class="text-2xl font-bold mb-4 text-red-600 text-center">{Bonus - key phrases for you}</h3>
+
+            <!-- Section 5: Professional Duties: "What I Do" -->
+            <h3 class="text-xl font-bold mt-8 mb-4">5. Professional Duties: "What I Do"</h3>
+            <div class="grid grid-cols-1 gap-6">
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">5.1 Professional Duties</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">I manage</span> = Eu gerencio<br/>
+                        2. <span class="font-bold text-cyan-400">I manage multiple projects</span> = Eu gerencio vários projetos<br/>
+                        3. <span class="font-bold text-cyan-400">I lead a team</span> = Eu lidero uma equipe<br/>
+                        4. <span class="font-bold text-cyan-400">I coordinate tasks</span> = Eu coordeno tarefas<br/>
+                        5. <span class="font-bold text-cyan-400">I monitor deadlines</span> = Eu monitoro prazos<br/>
+                    </p>
+                </div>
+            </div>
+
+            ---
+
+            <!-- Section 6: Academic and Educational Background -->
+            <h3 class="text-xl font-bold mt-8 mb-4">6. Academic and Educational Background</h3>
+            <div class="grid grid-cols-1 gap-6">
+                <!-- Block 6.1: Degrees and Graduation -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">6.1 My Degree & Graduation</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">I have a degree in...</span> (Eu tenho um diploma em...)<br/>
+                        <span class="font-bold text-cyan-400">I graduated with a degree in...</span> (Eu me formei com um diploma em...)<br/>
+                        <span class="font-bold text-cyan-400">I majored in...</span> (Eu me especializei em...)
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> In English, a **"degree"** is the academic title you get after college. **"Graduation"** refers to the ceremony itself, not the diploma or the completion of your studies.
+                    </p>
+                </div>
+
+                <!-- Block 6.2: Graduate Studies -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">6.2 Graduate Studies (Post-graduation / Especialização)</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        In the U.S., "**post-graduation**" isn't a common term. Instead, use these phrases:<br/><br/>
+                        <span class="font-bold text-cyan-400">I have a graduate degree in...</span> (Eu tenho uma pós-graduação em...)<br/>
+                        <span class="font-bold text-cyan-400">I'm pursuing a master's degree in...</span> (Eu estou cursando um mestrado em...)
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>For "Especialização":</strong> You can say **"I have a specialization in..."** or **"I specialized in..."** to talk about a specific area of focus within your field.
+                    </p>
+                </div>
+
+                <!-- Block 6.3: Courses & School -->
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">6.3 Courses & School</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        <span class="font-bold text-cyan-400">I took some courses on...</span> (Eu fiz alguns cursos sobre...)<br/>
+                        <span class="font-bold text-cyan-400">I studied...</span> (Eu estudei...)<br/>
+                        <span class="font-bold text-cyan-400">I attended...</span> (Eu frequentei...)
+                    </p>
+                    <p class="bg-gray-700 p-3 rounded-md text-gray-300 text-sm">
+                        <strong>Explanation:</strong> "Took courses" is a natural way to say you completed classes. "Attended" is used for going to a school or university regularly.
+                    </p>
+                </div>
+            </div>
+            
+            ---
+            
+            <!-- Section 7: Reporting Problems: "This is the Problem" -->
+            <h3 class="text-xl font-bold mt-8 mb-4">7. Reporting Problems: "This is the Problem"</h3>
+            <div class="grid grid-cols-1 gap-6">
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">7.1 Reporting Problems</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">There is a delay</span> = Há um atraso<br/>
+                        2. <span class="font-bold text-cyan-400">We are facing a challenge</span> = Nós estamos enfrentando um desafio<br/>
+                        3. <span class="font-bold text-cyan-400">This is affecting our results</span> = Isso está afetando nossos resultados<br/>
+                    </p>
+                </div>
+            </div>
+
+            ---
+
+            <!-- Section 8: Proposing Solutions: "Here's How We Fix It" -->
+            <h3 class="text-xl font-bold mt-8 mb-4">8. Proposing Solutions: "Here's How We Fix It"</h3>
+            <div class="grid grid-cols-1 gap-6">
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">8.1 Proposing Solutions</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">One solution is</span> = Uma solução é<br/>
+                        2. <span class="font-bold text-cyan-400">We could try a different approach</span> = Nós poderíamos tentar uma abordagem diferente<br/>
+                        3. <span class="font-bold text-cyan-400">Let's focus on cost reduction</span> = Vamos focar na redução de custos<br/>
+                    </p>
+                </div>
+            </div>
+
+            ---
+
+            <!-- Section 9: Negotiating: "Making Agreements" -->
+            <h3 class="text-xl font-bold mt-8 mb-4">9. Negotiating: "Making Agreements"</h3>
+            <div class="grid grid-cols-1 gap-6">
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">9.1 Negotiating</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">We need to discuss</span> = Nós precisamos discutir<br/>
+                        2. <span class="font-bold text-cyan-400">We need to discuss the terms</span> = Nós precisamos discutir os termos<br/>
+                        3. <span class="font-bold text-cyan-400">I want to negotiate</span> = Eu quero negociar<br/>
+                        4. <span class="font-bold text-cyan-400">Can we find a compromise?</span> = Podemos encontrar um compromisso?<br/>
+                    </p>
+                </div>
+            </div>
+
+            ---
+
+            <!-- Section 10: Giving Feedback: "Sharing Your Thoughts" -->
+            <h3 class="text-xl font-bold mt-8 mb-4">10. Giving Feedback: "Sharing Your Thoughts"</h3>
+            <div class="grid grid-cols-1 gap-6">
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">10.1 Giving Feedback</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">I think your idea is great</span> = Eu acho que sua ideia é ótima<br/>
+                        2. <span class="font-bold text-cyan-400">My concern is</span> = Minha preocupação é<br/>
+                        3. <span class="font-bold text-cyan-400">Could you explain more about that?</span> = Você poderia explicar mais sobre isso?<br/>
+                    </p>
+                </div>
+            </div>
+
+            ---
+
+            <!-- Section 11: Making Appointments: "Can we meet?" -->
+            <h3 class="text-xl font-bold mt-8 mb-4">11. Making Appointments: "Can we meet?"</h3>
+            <div class="grid grid-cols-1 gap-6">
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">11.1 Making Appointments</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">Can we schedule a meeting?</span> = Podemos agendar uma reunião?<br/>
+                        2. <span class="font-bold text-cyan-400">What time works for you?</span> = Que horário funciona para você?<br/>
+                        3. <span class="font-bold text-cyan-400">I am available on...</span> = Estou disponível em...<br/>
+                        4. <span class="font-bold text-cyan-400">Could we reschedule?</span> = Poderíamos remarcar?<br/>
+                    </p>
+                </div>
+            </div>
+
+            ---
+
+            <!-- Section 12: Time Management: "How do you prioritize?" -->
+            <h3 class="text-xl font-bold mt-8 mb-4">12. Time Management: "How do you prioritize?"</h3>
+            <div class="grid grid-cols-1 gap-6">
+                <div class="bg-gray-800 rounded-xl p-6 shadow-xl hover:bg-gray-700 transition-colors duration-300">
+                    <h4 class="text-lg font-bold mb-2 text-red-400">12.1 Time Management</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                        1. <span class="font-bold text-cyan-400">I am focusing on...</span> = Estou me concentrando em...<br/>
+                        2. <span class="font-bold text-cyan-400">This is my top priority.</span> = Esta é a minha principal prioridade.<br/>
+                        3. <span class="font-bold text-cyan-400">Let's set a deadline.</span> = Vamos definir um prazo.<br/>
+                        4. <span class="font-bold text-cyan-400">We are ahead of schedule.</span> = Estamos adiantados.<br/>
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <footer class="mt-24 text-center text-gray-500 text-sm">
+            <p>Daby @2025</p>
+        </footer>
+    </main>
+
+    <script>
+        function checkAnswer(textareaId, correctAnswer) {
+            const textarea = document.getElementById(textareaId);
+            const feedbackSpan = document.getElementById(`feedback-${textareaId.split('-')[1]}`);
+            const userAnswer = textarea.value.trim().toLowerCase().replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g,"").replace(/\s{2,}/g," ");
+            const cleanedCorrectAnswer = correctAnswer.toLowerCase().replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g,"").replace(/\s{2,}/g," ");
+
+            if (userAnswer === cleanedCorrectAnswer) {
+                feedbackSpan.textContent = 'Correto! 😎';
+                feedbackSpan.className = 'text-sm font-semibold text-green-500';
+            } else {
+                feedbackSpan.textContent = 'Tente novamente. 😢';
+                feedbackSpan.className = 'text-sm font-semibold text-red-500';
+            }
+        }
+    </script>
+</body>
+</html>
